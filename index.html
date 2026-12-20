@@ -226,6 +226,54 @@
             color: var(--primary-color);
         }
 
+        /* Apps Section */
+        .apps {
+            background: white;
+        }
+
+        .app-card {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2.5rem;
+            border-radius: 20px;
+            background: linear-gradient(145deg, #f5f7fa 0%, #e9ecef 100%);
+            text-decoration: none;
+            color: inherit;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .app-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .app-card img {
+            width: 112px;
+            height: 112px;
+            flex: none;
+        }
+
+        .app-card h3 {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+        }
+
+        .app-card .app-tag {
+            color: #667eea;
+            font-weight: 600;
+            margin-top: 0.75rem;
+        }
+
+        @media (max-width: 768px) {
+            .app-card {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
         /* Approach Section */
         .approach {
             background: var(--bg-light);
@@ -353,6 +401,7 @@
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#services">Services</a></li>
+                <li><a href="#apps">Apps</a></li>
                 <li><a href="#approach">Approach</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
@@ -395,6 +444,19 @@
         </div>
     </section>
 
+    <!-- Apps Section -->
+    <section class="apps reveal" id="apps">
+        <h2 class="section-title">Our Apps</h2>
+        <a class="app-card" href="/link-stripper/">
+            <img src="/assets/link-stripper/icon.png" alt="Link Stripper icon: a peeled banana">
+            <div>
+                <h3>Link Stripper for Mac</h3>
+                <p>Copy a link, paste a clean one. Link Stripper removes utm_, fbclid, gclid and other trackers from the links you copy, right on your Mac. No network, no accounts, no tracking.</p>
+                <p class="app-tag">Coming soon to the Mac App Store →</p>
+            </div>
+        </a>
+    </section>
+
     <!-- Approach Section -->
     <section class="approach reveal" id="approach">
         <h2 class="section-title">Our Approach</h2>
@@ -417,7 +479,8 @@
     <!-- Footer -->
     <footer>
         <p class="footer-tagline">Silky Apps - The Fabric of Great Software</p>
-        <p>&copy; 2025 Silky Apps. All rights reserved.</p>
+        <p><a href="/link-stripper/" style="color: inherit;">Link Stripper</a> · <a href="/link-stripper/privacy/" style="color: inherit;">Privacy</a> · <a href="/link-stripper/support/" style="color: inherit;">Support</a></p>
+        <p>&copy; 2026 Silky Apps. All rights reserved.</p>
     </footer>
 
     <script>
